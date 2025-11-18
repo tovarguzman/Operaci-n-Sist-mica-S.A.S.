@@ -23,12 +23,20 @@ Aplicación de escritorio hecha con python que simula el flujo productivo de un 
 
 ## Cómo ejecutar la aplicación
 
-1. Abre una terminal y ve a la carpeta del proyecto:
-   ```
-   cd /ruta/al/proyecto
-   ```
+1. Descargar el proyecto
 
-2. Ejecuta la aplicación:
+### — Descargar ZIP desde GitHub 
+
+   1.1. En el repositorio de GitHub, haz clic en el botón **Code** (verde).
+
+   1.2. Selecciona **Download ZIP**.
+
+   1.3. Extrae el ZIP en cualquier carpeta de tu computador.
+
+
+2. ve a la carpeta del proyecto llamada invent:
+
+3. Ejecuta la aplicación:
    ```
    python main.py
    ```
