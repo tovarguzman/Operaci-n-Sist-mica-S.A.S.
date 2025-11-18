@@ -1,7 +1,7 @@
 # Simulación de Proceso Productivo — Operación Sistémica S.A.S.
 
-Aplicación de escritorio (Tkinter) que simula el flujo productivo descrito en el diagrama. Permite:
-- Registrar entradas de recepción de mercancía por un "wizard" (interfaz con mouse).
+Aplicación de escritorio hecha con python que simula el flujo productivo de un inventario. Permite:
+- Registrar entradas de recepción de mercancía.
 - Seguir decisiones del proceso (producto conforme/no conforme, disponibilidad, entregas, reclamos).
 - Guardar registros en formato JSON y un TXT legible como respaldo.
 - Visualizar todos los registros guardados en una tabla y ver detalles.
