@@ -1,0 +1,1322 @@
+[
+  {
+    "timestamp": "2025-11-18T02:00:00Z",
+    "producto": "Refrigerador 350L",
+    "marca": "LG",
+    "modelo": "GR-350X",
+    "referencia": "RF-001",
+    "tipo": "Refrigerador",
+    "rotacion": "media",
+    "ubicacion": "BOD-01-RACK-01",
+    "inventario_ref": {
+      "producto": "Refrigerador 350L",
+      "cantidad": 12,
+      "ubicacion": "BOD-01-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:01:00Z",
+    "producto": "Lavadora 8kg",
+    "marca": "Samsung",
+    "modelo": "WM-8S",
+    "referencia": "LW-002",
+    "tipo": "Lavadora",
+    "rotacion": "alta",
+    "ubicacion": "BOD-01-RACK-02",
+    "inventario_ref": {
+      "producto": "Lavadora 8kg",
+      "cantidad": 18,
+      "ubicacion": "BOD-01-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:02:00Z",
+    "producto": "Microondas 25L",
+    "marca": "Panasonic",
+    "modelo": "MW-25P",
+    "referencia": "MW-003",
+    "tipo": "Microondas",
+    "rotacion": "alta",
+    "ubicacion": "BOD-01-RACK-03",
+    "inventario_ref": {
+      "producto": "Microondas 25L",
+      "cantidad": 25,
+      "ubicacion": "BOD-01-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:03:00Z",
+    "producto": "Horno eléctrico 60cm",
+    "marca": "Bosch",
+    "modelo": "HB-60B",
+    "referencia": "HR-004",
+    "tipo": "Horno",
+    "rotacion": "media",
+    "ubicacion": "BOD-01-RACK-04",
+    "inventario_ref": {
+      "producto": "Horno eléctrico 60cm",
+      "cantidad": 8,
+      "ubicacion": "BOD-01-RACK-04"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:04:00Z",
+    "producto": "Secadora 9kg",
+    "marca": "Whirlpool",
+    "modelo": "SD-9W",
+    "referencia": "SD-005",
+    "tipo": "Secadora",
+    "rotacion": "media",
+    "ubicacion": "BOD-02-AISLE-01",
+    "inventario_ref": {
+      "producto": "Secadora 9kg",
+      "cantidad": 7,
+      "ubicacion": "BOD-02-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:05:00Z",
+    "producto": "Televisor 43\" LED",
+    "marca": "Hisense",
+    "modelo": "TV-43H",
+    "referencia": "TV-006",
+    "tipo": "Televisor",
+    "rotacion": "alta",
+    "ubicacion": "BOD-02-AISLE-02",
+    "inventario_ref": {
+      "producto": "Televisor 43 LED",
+      "cantidad": 22,
+      "ubicacion": "BOD-02-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:06:00Z",
+    "producto": "Refrigerador 500L (No Frost)",
+    "marca": "Samsung",
+    "modelo": "RF-500N",
+    "referencia": "RF-007",
+    "tipo": "Refrigerador",
+    "rotacion": "media",
+    "ubicacion": "BOD-02-AISLE-03",
+    "inventario_ref": {
+      "producto": "Refrigerador 500L",
+      "cantidad": 6,
+      "ubicacion": "BOD-02-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:07:00Z",
+    "producto": "Licuadora 1.5L",
+    "marca": "Oster",
+    "modelo": "BL-150",
+    "referencia": "LC-008",
+    "tipo": "Licuadora",
+    "rotacion": "alta",
+    "ubicacion": "BOD-03-RACK-01",
+    "inventario_ref": {
+      "producto": "Licuadora 1.5L",
+      "cantidad": 40,
+      "ubicacion": "BOD-03-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:08:00Z",
+    "producto": "Aspiradora ciclónica",
+    "marca": "Electrolux",
+    "modelo": "AS-VC",
+    "referencia": "AS-009",
+    "tipo": "Aspiradora",
+    "rotacion": "media",
+    "ubicacion": "BOD-03-RACK-02",
+    "inventario_ref": {
+      "producto": "Aspiradora ciclónica",
+      "cantidad": 15,
+      "ubicacion": "BOD-03-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:09:00Z",
+    "producto": "Cafetera exprés",
+    "marca": "Philips",
+    "modelo": "CF-EX200",
+    "referencia": "CF-010",
+    "tipo": "Cafetera",
+    "rotacion": "alta",
+    "ubicacion": "BOD-03-RACK-03",
+    "inventario_ref": {
+      "producto": "Cafetera exprés",
+      "cantidad": 30,
+      "ubicacion": "BOD-03-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:10:00Z",
+    "producto": "Horno microondas con grill 28L",
+    "marca": "Daewoo",
+    "modelo": "MG-28D",
+    "referencia": "MW-011",
+    "tipo": "Microondas",
+    "rotacion": "media",
+    "ubicacion": "BOD-04-RACK-01",
+    "inventario_ref": {
+      "producto": "Microondas 28L",
+      "cantidad": 14,
+      "ubicacion": "BOD-04-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:11:00Z",
+    "producto": "Extractor de jugos",
+    "marca": "Philips",
+    "modelo": "EX-300",
+    "referencia": "EX-012",
+    "tipo": "Extractor",
+    "rotacion": "media",
+    "ubicacion": "BOD-04-RACK-02",
+    "inventario_ref": {
+      "producto": "Extractor de jugos",
+      "cantidad": 20,
+      "ubicacion": "BOD-04-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:12:00Z",
+    "producto": "Plancha vapor",
+    "marca": "Tefal",
+    "modelo": "PL-200",
+    "referencia": "PL-013",
+    "tipo": "Plancha",
+    "rotacion": "baja",
+    "ubicacion": "BOD-04-RACK-03",
+    "inventario_ref": {
+      "producto": "Plancha vapor",
+      "cantidad": 10,
+      "ubicacion": "BOD-04-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:13:00Z",
+    "producto": "Purificador de agua",
+    "marca": "Coway",
+    "modelo": "PW-100",
+    "referencia": "PW-014",
+    "tipo": "Purificador",
+    "rotacion": "media",
+    "ubicacion": "BOD-05-AISLE-01",
+    "inventario_ref": {
+      "producto": "Purificador de agua",
+      "cantidad": 9,
+      "ubicacion": "BOD-05-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:14:00Z",
+    "producto": "Calentador eléctrico 20L",
+    "marca": "Ariston",
+    "modelo": "HE-20A",
+    "referencia": "CA-015",
+    "tipo": "Calentador",
+    "rotacion": "baja",
+    "ubicacion": "BOD-05-AISLE-02",
+    "inventario_ref": {
+      "producto": "Calentador 20L",
+      "cantidad": 5,
+      "ubicacion": "BOD-05-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:15:00Z",
+    "producto": "Aire acondicionado Split 12000BTU",
+    "marca": "LG",
+    "modelo": "AC-12LG",
+    "referencia": "AC-016",
+    "tipo": "Aire acondicionado",
+    "rotacion": "media",
+    "ubicacion": "BOD-05-AISLE-03",
+    "inventario_ref": {
+      "producto": "AC 12000BTU",
+      "cantidad": 11,
+      "ubicacion": "BOD-05-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:16:00Z",
+    "producto": "Lavavajillas 12 cubiertos",
+    "marca": "Bosch",
+    "modelo": "DW-12B",
+    "referencia": "LV-017",
+    "tipo": "Lavavajillas",
+    "rotacion": "media",
+    "ubicacion": "BOD-06-RACK-01",
+    "inventario_ref": {
+      "producto": "Lavavajillas 12",
+      "cantidad": 4,
+      "ubicacion": "BOD-06-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:17:00Z",
+    "producto": "Televisor 55\" OLED",
+    "marca": "Sony",
+    "modelo": "TV-55O",
+    "referencia": "TV-018",
+    "tipo": "Televisor",
+    "rotacion": "media",
+    "ubicacion": "BOD-06-RACK-02",
+    "inventario_ref": {
+      "producto": "Televisor 55 OLED",
+      "cantidad": 6,
+      "ubicacion": "BOD-06-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:18:00Z",
+    "producto": "Plancha industrial",
+    "marca": "Black+Decker",
+    "modelo": "PI-300",
+    "referencia": "PL-019",
+    "tipo": "Plancha",
+    "rotacion": "baja",
+    "ubicacion": "BOD-06-RACK-03",
+    "inventario_ref": {
+      "producto": "Plancha industrial",
+      "cantidad": 3,
+      "ubicacion": "BOD-06-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:19:00Z",
+    "producto": "Freidora de aire 5L",
+    "marca": "Philips",
+    "modelo": "AF-500",
+    "referencia": "FR-020",
+    "tipo": "Freidora",
+    "rotacion": "alta",
+    "ubicacion": "BOD-07-AISLE-01",
+    "inventario_ref": {
+      "producto": "Freidora de aire 5L",
+      "cantidad": 28,
+      "ubicacion": "BOD-07-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:20:00Z",
+    "producto": "Cocina a gas 4 puestos",
+    "marca": "Mabe",
+    "modelo": "CG-4M",
+    "referencia": "CK-021",
+    "tipo": "Cocina",
+    "rotacion": "media",
+    "ubicacion": "BOD-07-AISLE-02",
+    "inventario_ref": {
+      "producto": "Cocina a gas 4 puestos",
+      "cantidad": 9,
+      "ubicacion": "BOD-07-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:21:00Z",
+    "producto": "Tostadora 2 ranuras",
+    "marca": "Oster",
+    "modelo": "TS-2",
+    "referencia": "TO-022",
+    "tipo": "Tostadora",
+    "rotacion": "alta",
+    "ubicacion": "BOD-07-AISLE-03",
+    "inventario_ref": {
+      "producto": "Tostadora 2 ranuras",
+      "cantidad": 35,
+      "ubicacion": "BOD-07-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:22:00Z",
+    "producto": "Secador de cabello profesional",
+    "marca": "Remington",
+    "modelo": "SD-PR",
+    "referencia": "SD-023",
+    "tipo": "Secador",
+    "rotacion": "media",
+    "ubicacion": "BOD-08-RACK-01",
+    "inventario_ref": {
+      "producto": "Secador cabello profesional",
+      "cantidad": 16,
+      "ubicacion": "BOD-08-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:23:00Z",
+    "producto": "Cocina eléctrica 2 hornillas",
+    "marca": "Midea",
+    "modelo": "CE-2M",
+    "referencia": "CK-024",
+    "tipo": "Cocina",
+    "rotacion": "media",
+    "ubicacion": "BOD-08-RACK-02",
+    "inventario_ref": {
+      "producto": "Cocina eléctrica 2",
+      "cantidad": 21,
+      "ubicacion": "BOD-08-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:24:00Z",
+    "producto": "Parrilla eléctrica 30cm",
+    "marca": "Black+Decker",
+    "modelo": "PG-30",
+    "referencia": "PR-025",
+    "tipo": "Parrilla",
+    "rotacion": "baja",
+    "ubicacion": "BOD-08-RACK-03",
+    "inventario_ref": {
+      "producto": "Parrilla eléctrica 30cm",
+      "cantidad": 12,
+      "ubicacion": "BOD-08-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:25:00Z",
+    "producto": "Lavadora secadora combo 10kg",
+    "marca": "Electrolux",
+    "modelo": "LC-10E",
+    "referencia": "LW-026",
+    "tipo": "Lavadora/Secadora",
+    "rotacion": "media",
+    "ubicacion": "BOD-09-AISLE-01",
+    "inventario_ref": {
+      "producto": "Lavadora secadora 10kg",
+      "cantidad": 5,
+      "ubicacion": "BOD-09-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:26:00Z",
+    "producto": "Campana extractora 90cm",
+    "marca": "Teka",
+    "modelo": "CE-90T",
+    "referencia": "CA-027",
+    "tipo": "Campana",
+    "rotacion": "baja",
+    "ubicacion": "BOD-09-AISLE-02",
+    "inventario_ref": {
+      "producto": "Campana extractora 90cm",
+      "cantidad": 4,
+      "ubicacion": "BOD-09-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:27:00Z",
+    "producto": "Refrigerador compacto 120L",
+    "marca": "Daewoo",
+    "modelo": "RC-120D",
+    "referencia": "RF-028",
+    "tipo": "Refrigerador",
+    "rotacion": "alta",
+    "ubicacion": "BOD-09-AISLE-03",
+    "inventario_ref": {
+      "producto": "Refrigerador compacto 120L",
+      "cantidad": 26,
+      "ubicacion": "BOD-09-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:28:00Z",
+    "producto": "Televisor 32\" Smart",
+    "marca": "Samsung",
+    "modelo": "TV-32S",
+    "referencia": "TV-029",
+    "tipo": "Televisor",
+    "rotacion": "alta",
+    "ubicacion": "BOD-10-RACK-01",
+    "inventario_ref": {
+      "producto": "Televisor 32 Smart",
+      "cantidad": 33,
+      "ubicacion": "BOD-10-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:29:00Z",
+    "producto": "Batidora de mano",
+    "marca": "Philips",
+    "modelo": "BM-100",
+    "referencia": "BT-030",
+    "tipo": "Batidora",
+    "rotacion": "alta",
+    "ubicacion": "BOD-10-RACK-02",
+    "inventario_ref": {
+      "producto": "Batidora de mano",
+      "cantidad": 45,
+      "ubicacion": "BOD-10-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:30:00Z",
+    "producto": "Robot de cocina",
+    "marca": "Thermomix",
+    "modelo": "TM-6",
+    "referencia": "RC-031",
+    "tipo": "Robot de cocina",
+    "rotacion": "baja",
+    "ubicacion": "BOD-10-RACK-03",
+    "inventario_ref": {
+      "producto": "Robot de cocina TM-6",
+      "cantidad": 2,
+      "ubicacion": "BOD-10-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:31:00Z",
+    "producto": "Cafetera de filtro 12 tazas",
+    "marca": "Braun",
+    "modelo": "CF-12B",
+    "referencia": "CF-032",
+    "tipo": "Cafetera",
+    "rotacion": "media",
+    "ubicacion": "BOD-11-AISLE-01",
+    "inventario_ref": {
+      "producto": "Cafetera filtro 12",
+      "cantidad": 19,
+      "ubicacion": "BOD-11-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:32:00Z",
+    "producto": "Congelador horizontal 400L",
+    "marca": "Whirlpool",
+    "modelo": "CH-400W",
+    "referencia": "CG-033",
+    "tipo": "Congelador",
+    "rotacion": "baja",
+    "ubicacion": "BOD-11-AISLE-02",
+    "inventario_ref": {
+      "producto": "Congelador 400L",
+      "cantidad": 3,
+      "ubicacion": "BOD-11-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:33:00Z",
+    "producto": "Purificador de aire",
+    "marca": "Xiaomi",
+    "modelo": "PA-200",
+    "referencia": "PA-034",
+    "tipo": "Purificador",
+    "rotacion": "media",
+    "ubicacion": "BOD-11-AISLE-03",
+    "inventario_ref": {
+      "producto": "Purificador de aire",
+      "cantidad": 17,
+      "ubicacion": "BOD-11-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:34:00Z",
+    "producto": "Freidora industrial 10L",
+    "marca": "Oster",
+    "modelo": "FI-10",
+    "referencia": "FR-035",
+    "tipo": "Freidora",
+    "rotacion": "baja",
+    "ubicacion": "BOD-12-RACK-01",
+    "inventario_ref": {
+      "producto": "Freidora industrial 10L",
+      "cantidad": 2,
+      "ubicacion": "BOD-12-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:35:00Z",
+    "producto": "Encimera vitrocerámica 60cm",
+    "marca": "Teka",
+    "modelo": "VC-60T",
+    "referencia": "EN-036",
+    "tipo": "Encimera",
+    "rotacion": "baja",
+    "ubicacion": "BOD-12-RACK-02",
+    "inventario_ref": {
+      "producto": "Encimera 60cm",
+      "cantidad": 5,
+      "ubicacion": "BOD-12-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:36:00Z",
+    "producto": "Termo para agua caliente",
+    "marca": "Thermos",
+    "modelo": "TH-3",
+    "referencia": "TM-037",
+    "tipo": "Termo",
+    "rotacion": "alta",
+    "ubicacion": "BOD-12-RACK-03",
+    "inventario_ref": {
+      "producto": "Termo agua caliente",
+      "cantidad": 60,
+      "ubicacion": "BOD-12-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:37:00Z",
+    "producto": "Cortadora de pelo profesional",
+    "marca": "Wahl",
+    "modelo": "CP-100",
+    "referencia": "CP-038",
+    "tipo": "Cortadora",
+    "rotacion": "media",
+    "ubicacion": "BOD-13-AISLE-01",
+    "inventario_ref": {
+      "producto": "Cortadora profesional",
+      "cantidad": 14,
+      "ubicacion": "BOD-13-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:38:00Z",
+    "producto": "Plancha de pelo",
+    "marca": "Remington",
+    "modelo": "PH-200",
+    "referencia": "PH-039",
+    "tipo": "Plancha pelo",
+    "rotacion": "alta",
+    "ubicacion": "BOD-13-AISLE-02",
+    "inventario_ref": {
+      "producto": "Plancha de pelo",
+      "cantidad": 27,
+      "ubicacion": "BOD-13-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:39:00Z",
+    "producto": "Cocina portátil de inducción",
+    "marca": "Tefal",
+    "modelo": "IN-100",
+    "referencia": "CI-040",
+    "tipo": "Cocina portátil",
+    "rotacion": "alta",
+    "ubicacion": "BOD-13-AISLE-03",
+    "inventario_ref": {
+      "producto": "Cocina portátil inducción",
+      "cantidad": 34,
+      "ubicacion": "BOD-13-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:40:00Z",
+    "producto": "Secadora de toallas",
+    "marca": "Bosch",
+    "modelo": "ST-50",
+    "referencia": "SD-041",
+    "tipo": "Secadora toallas",
+    "rotacion": "baja",
+    "ubicacion": "BOD-14-RACK-01",
+    "inventario_ref": {
+      "producto": "Secadora toallas",
+      "cantidad": 3,
+      "ubicacion": "BOD-14-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:41:00Z",
+    "producto": "Filtro de agua por ósmosis",
+    "marca": "Puricom",
+    "modelo": "OS-300",
+    "referencia": "FW-042",
+    "tipo": "Filtro agua",
+    "rotacion": "media",
+    "ubicacion": "BOD-14-RACK-02",
+    "inventario_ref": {
+      "producto": "Filtro ósmosis",
+      "cantidad": 13,
+      "ubicacion": "BOD-14-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:42:00Z",
+    "producto": "Cortadora de alimentos",
+    "marca": "Berkel",
+    "modelo": "CF-250",
+    "referencia": "CA-043",
+    "tipo": "Cortadora",
+    "rotacion": "baja",
+    "ubicacion": "BOD-14-RACK-03",
+    "inventario_ref": {
+      "producto": "Cortadora alimentos",
+      "cantidad": 2,
+      "ubicacion": "BOD-14-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:43:00Z",
+    "producto": "Cafetera automática 1.5L",
+    "marca": "Jura",
+    "modelo": "JA-150",
+    "referencia": "CF-044",
+    "tipo": "Cafetera",
+    "rotacion": "baja",
+    "ubicacion": "BOD-15-AISLE-01",
+    "inventario_ref": {
+      "producto": "Cafetera automática",
+      "cantidad": 6,
+      "ubicacion": "BOD-15-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:44:00Z",
+    "producto": "Barra de sonido",
+    "marca": "Sony",
+    "modelo": "BS-300",
+    "referencia": "AU-045",
+    "tipo": "Audio",
+    "rotacion": "media",
+    "ubicacion": "BOD-15-AISLE-02",
+    "inventario_ref": {
+      "producto": "Barra sonido",
+      "cantidad": 12,
+      "ubicacion": "BOD-15-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:45:00Z",
+    "producto": "Refrigerador vinoteca 50 botellas",
+    "marca": "Samsung",
+    "modelo": "VC-50",
+    "referencia": "RF-046",
+    "tipo": "Vinoteca",
+    "rotacion": "baja",
+    "ubicacion": "BOD-15-AISLE-03",
+    "inventario_ref": {
+      "producto": "Vinoteca 50 botellas",
+      "cantidad": 4,
+      "ubicacion": "BOD-15-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:46:00Z",
+    "producto": "Enfriador de bebidas",
+    "marca": "Igloo",
+    "modelo": "EB-100",
+    "referencia": "EB-047",
+    "tipo": "Enfriador",
+    "rotacion": "alta",
+    "ubicacion": "BOD-16-RACK-01",
+    "inventario_ref": {
+      "producto": "Enfriador bebidas",
+      "cantidad": 20,
+      "ubicacion": "BOD-16-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:47:00Z",
+    "producto": "Extractor de aire industrial",
+    "marca": "Falmec",
+    "modelo": "EA-400",
+    "referencia": "EX-048",
+    "tipo": "Extractor",
+    "rotacion": "baja",
+    "ubicacion": "BOD-16-RACK-02",
+    "inventario_ref": {
+      "producto": "Extractor industrial",
+      "cantidad": 1,
+      "ubicacion": "BOD-16-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:48:00Z",
+    "producto": "Sistema de sonido 5.1",
+    "marca": "Yamaha",
+    "modelo": "SY-5.1",
+    "referencia": "AU-049",
+    "tipo": "Audio",
+    "rotacion": "baja",
+    "ubicacion": "BOD-16-RACK-03",
+    "inventario_ref": {
+      "producto": "Sistema sonido 5.1",
+      "cantidad": 3,
+      "ubicacion": "BOD-16-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:49:00Z",
+    "producto": "Parrilla a gas profesional",
+    "marca": "Char-Broil",
+    "modelo": "PGP-400",
+    "referencia": "PR-050",
+    "tipo": "Parrilla",
+    "rotacion": "baja",
+    "ubicacion": "BOD-17-AISLE-01",
+    "inventario_ref": {
+      "producto": "Parrilla profesional",
+      "cantidad": 2,
+      "ubicacion": "BOD-17-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:50:00Z",
+    "producto": "Calefactor eléctrico 2kW",
+    "marca": "DeLonghi",
+    "modelo": "CH-2K",
+    "referencia": "CF-051",
+    "tipo": "Calefactor",
+    "rotacion": "media",
+    "ubicacion": "BOD-17-AISLE-02",
+    "inventario_ref": {
+      "producto": "Calefactor 2kW",
+      "cantidad": 23,
+      "ubicacion": "BOD-17-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:51:00Z",
+    "producto": "Termómetro la cocina",
+    "marca": "ThermoPro",
+    "modelo": "TP-20",
+    "referencia": "TM-052",
+    "tipo": "Accesorio",
+    "rotacion": "alta",
+    "ubicacion": "BOD-17-AISLE-03",
+    "inventario_ref": {
+      "producto": "Termómetro cocina",
+      "cantidad": 75,
+      "ubicacion": "BOD-17-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:52:00Z",
+    "producto": "Parrilla eléctrica doble",
+    "marca": "Philips",
+    "modelo": "PD-400",
+    "referencia": "PR-053",
+    "tipo": "Parrilla",
+    "rotacion": "media",
+    "ubicacion": "BOD-18-RACK-01",
+    "inventario_ref": {
+      "producto": "Parrilla eléctrica doble",
+      "cantidad": 10,
+      "ubicacion": "BOD-18-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:53:00Z",
+    "producto": "Reproductor Blu-Ray",
+    "marca": "LG",
+    "modelo": "BR-100",
+    "referencia": "AU-054",
+    "tipo": "Audio/Video",
+    "rotacion": "baja",
+    "ubicacion": "BOD-18-RACK-02",
+    "inventario_ref": {
+      "producto": "Reproductor Blu-Ray",
+      "cantidad": 8,
+      "ubicacion": "BOD-18-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:54:00Z",
+    "producto": "Congelador vertical 250L",
+    "marca": "Mabe",
+    "modelo": "CV-250",
+    "referencia": "CG-055",
+    "tipo": "Congelador",
+    "rotacion": "baja",
+    "ubicacion": "BOD-18-RACK-03",
+    "inventario_ref": {
+      "producto": "Congelador vertical 250L",
+      "cantidad": 4,
+      "ubicacion": "BOD-18-RACK-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:55:00Z",
+    "producto": "Microondas compacto 20L",
+    "marca": "LG",
+    "modelo": "MW-20C",
+    "referencia": "MW-056",
+    "tipo": "Microondas",
+    "rotacion": "alta",
+    "ubicacion": "BOD-19-AISLE-01",
+    "inventario_ref": {
+      "producto": "Microondas 20L",
+      "cantidad": 50,
+      "ubicacion": "BOD-19-AISLE-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:56:00Z",
+    "producto": "Licuadora profesional 2L",
+    "marca": "Vitamix",
+    "modelo": "VP-2",
+    "referencia": "LC-057",
+    "tipo": "Licuadora",
+    "rotacion": "media",
+    "ubicacion": "BOD-19-AISLE-02",
+    "inventario_ref": {
+      "producto": "Licuadora profesional 2L",
+      "cantidad": 6,
+      "ubicacion": "BOD-19-AISLE-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:57:00Z",
+    "producto": "Cafetera de cápsulas",
+    "marca": "Nespresso",
+    "modelo": "NP-200",
+    "referencia": "CF-058",
+    "tipo": "Cafetera",
+    "rotacion": "alta",
+    "ubicacion": "BOD-19-AISLE-03",
+    "inventario_ref": {
+      "producto": "Cafetera cápsulas",
+      "cantidad": 42,
+      "ubicacion": "BOD-19-AISLE-03"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:58:00Z",
+    "producto": "Robot aspirador",
+    "marca": "iRobot",
+    "modelo": "Roomba-900",
+    "referencia": "RA-059",
+    "tipo": "Aspiradora",
+    "rotacion": "media",
+    "ubicacion": "BOD-20-RACK-01",
+    "inventario_ref": {
+      "producto": "Robot aspirador",
+      "cantidad": 11,
+      "ubicacion": "BOD-20-RACK-01"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:59:00Z",
+    "producto": "Deshumidificador 20L",
+    "marca": "DeLonghi",
+    "modelo": "DH-20",
+    "referencia": "DH-060",
+    "tipo": "Deshumidificador",
+    "rotacion": "baja",
+    "ubicacion": "BOD-20-RACK-02",
+    "inventario_ref": {
+      "producto": "Deshumidificador 20L",
+      "cantidad": 9,
+      "ubicacion": "BOD-20-RACK-02"
+    },
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Registro inicial"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:38:50.501439Z",
+    "producto": "lavadora 9kg",
+    "referencia": "LV-91231D",
+    "tipo": "Lavadora",
+    "rotacion": "alta",
+    "ubicacion": "",
+    "inventario_ref": {},
+    "pedido": {},
+    "reporte_no_conformidad": {},
+    "final_status": "COMPLETADO",
+    "history": [
+      "Inicio del proceso",
+      "Recepción de mercancía: lavadora 9kg (ref:LV-91231D, tipo:Lavadora, rot:alta)",
+      "Verificación documental: OK",
+      "Decisión producto conforme: SÍ",
+      "Reubicación por sobrestock: NO realizada",
+      "Pedido en espera/reclamo: se demora mucho en llegar",
+      "Entrega final a cliente: SÍ",
+      "Decisión entrega en tiempo: SÍ",
+      "Fin del proceso"
+    ]
+  },
+  {
+    "timestamp": "2025-11-18T02:44:28.731471Z",
+    "producto": "picadora de carne",
+    "referencia": "PC-2341",
+    "tipo": "Industrial kg",
+    "rotacion": "baja",
+    "ubicacion": "PAS-04- FILA5",
+    "inventario_ref": {
+      "producto": "picadora de carne",
+      "cantidad": 0,
+      "ubicacion": "PAS-04- FILA5"
+    },
+    "pedido": {
+      "origen": "Sede",
+      "cantidad": 20
+    },
+    "reporte_no_conformidad": {
+      "motivo": "producto en mal estado",
+      "producto_ref": "PC-2341"
+    },
+    "final_status": "COMPLETADO",
+    "history": [
+      "Inicio del proceso",
+      "Recepción de mercancía: picadora de carne (ref:PC-2341, tipo:Industrial kg, rot:baja)",
+      "Verificación documental: OBSERVACIONES",
+      "Decisión producto conforme: NO",
+      "Reporte no conformidad/devolución: producto en mal estado",
+      "Clasificación: tipo=Industrial kg, ref=PC-2341, rotación=baja",
+      "Asignación de ubicación en bodega: PAS-04- FILA5",
+      "Registro inventario: ref=PC-2341, cantidad=15, ubicación=PAS-04- FILA5",
+      "Almacenamiento en estanterías: PAS-04- FILA5",
+      "Solicitud de pedido: origen=Sede, cantidad=20",
+      "Decisión producto disponible (automático): NO",
+      "Despacho del pedido: cantidad=20. Inventario 15 -> 0",
+      "Fin del proceso"
+    ]
+  }
+]
